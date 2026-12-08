@@ -1,0 +1,5 @@
+# the queue and history of your own jukebox
+data.json*
+
+__pycache__/
+*.pyc

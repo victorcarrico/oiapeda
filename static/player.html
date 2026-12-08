@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14121a">
+  <title>oiapeda player</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%B5%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="host">
+  <main class="stage">
+    <div class="screen">
+      <div id="video"></div>
+      <div id="cover" class="cover">
+        <button id="start" class="big" data-t="start"></button>
+        <p id="cover-text"></p>
+      </div>
+    </div>
+
+    <div class="deck">
+      <div class="info">
+        <div id="label" class="label"></div>
+        <div id="title" class="title"></div>
+        <div id="meta" class="meta"></div>
+      </div>
+      <div class="actions">
+        <button id="toggle" class="pill" disabled></button>
+        <button id="skip" class="pill" data-t="skip" disabled></button>
+        <button id="forget" class="pill" data-t="skipForget" disabled></button>
+      </div>
+    </div>
+
+    <div id="notice" class="notice" role="alert" hidden>
+      <span id="notice-text"></span>
+      <button id="notice-button" class="pill" hidden></button>
+    </div>
+  </main>
+
+  <aside class="side">
+    <section class="card join">
+      <div id="qr" class="qr"></div>
+      <p class="scan" data-t="scan"></p>
+      <p id="url" class="url"></p>
+      <p class="hint" data-t="scanHint"></p>
+    </section>
+
+    <h2 data-t="upNext"></h2>
+    <ol id="queue" class="list"></ol>
+    <p id="foot" class="foot"></p>
+  </aside>
+
+  <script src="/static/strings.js"></script>
+  <script src="/static/qrcode.js"></script>
+  <script src="/static/common.js"></script>
+  <script src="/static/player.js"></script>
+</body>
+</html>

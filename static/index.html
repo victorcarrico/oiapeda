@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://i.ytimg.com; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#14121a">
+  <title>oiapeda</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%B5%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="guest">
+  <header class="top">
+    <h1>oiapeda</h1>
+    <input id="name" class="name" maxlength="20" autocomplete="nickname" data-t-placeholder="namePlaceholder">
+  </header>
+
+  <main>
+    <section id="now" class="card now" aria-live="polite"></section>
+
+    <div class="finder">
+      <form id="find" role="search">
+        <input id="search" type="search" autocomplete="off" enterkeyhint="search" data-t-placeholder="searchPlaceholder">
+      </form>
+      <ul id="results" class="list results" hidden></ul>
+    </div>
+
+    <h2 data-t="upNext"></h2>
+    <ol id="queue" class="list"></ol>
+  </main>
+
+  <footer id="foot" class="foot"></footer>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="/static/strings.js"></script>
+  <script src="/static/common.js"></script>
+  <script src="/static/guest.js"></script>
+</body>
+</html>
