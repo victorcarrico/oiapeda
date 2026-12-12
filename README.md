@@ -27,6 +27,8 @@ python3 oiapeda.py
 
 Any Python from 3.8 on works. Use Chrome or another Chromium browser for the
 player page; see [Troubleshooting](#troubleshooting) for Firefox.
+<img width="1360" height="683" alt="oiapeda-player" src="https://github.com/user-attachments/assets/40a138b6-e906-423c-a917-d114ffb1c8ca" />
+<img width="585" height="1266" alt="oiapeda-client" src="https://github.com/user-attachments/assets/5109034c-81e6-429c-8cba-4ddf7acbf7a1" />
 
 ## How it behaves
 
