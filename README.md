@@ -138,3 +138,7 @@ YouTube replaced by fixed answers so they run offline.
 Inspired by [hub.rocks](https://github.com/vintasoftware/hub.rocks) by Vinta
 Software, which did this for an office with Django, Angular and a few hosted
 services. This is a from-scratch rewrite for a living room.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
