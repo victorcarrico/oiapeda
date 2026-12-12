@@ -9,6 +9,19 @@ plays next. Nobody logs in, the host included.
 It is one Python file and a plain web page. There is nothing to install: no
 packages, no build step, no database, no cloud account, no API key.
 
+<table>
+<tr>
+<td align="center" width="70%">
+<img src="https://github.com/user-attachments/assets/40a138b6-e906-423c-a917-d114ffb1c8ca" alt="Player page, showing the now-playing song, the queue and the QR code" width="100%">
+<br><sub>Player, on the computer by the speaker</sub>
+</td>
+<td align="center" width="30%">
+<img src="https://github.com/user-attachments/assets/5109034c-81e6-429c-8cba-4ddf7acbf7a1" alt="Guest page on a phone, showing search and the queue" width="100%">
+<br><sub>Guest page, on a phone</sub>
+</td>
+</tr>
+</table>
+
 ## Start it
 
 On the computer connected to the speaker:
@@ -27,8 +40,6 @@ python3 oiapeda.py
 
 Any Python from 3.8 on works. Use Chrome or another Chromium browser for the
 player page; see [Troubleshooting](#troubleshooting) for Firefox.
-<img width="1360" height="683" alt="oiapeda-player" src="https://github.com/user-attachments/assets/40a138b6-e906-423c-a917-d114ffb1c8ca" />
-<img width="585" height="1266" alt="oiapeda-client" src="https://github.com/user-attachments/assets/5109034c-81e6-429c-8cba-4ddf7acbf7a1" />
 
 ## How it behaves
 
